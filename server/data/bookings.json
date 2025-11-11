@@ -1,0 +1,122 @@
+[
+  {
+    "bookingId": "TRV001234ABCD",
+    "passengers": [
+      {
+        "name": "John Doe",
+        "age": 30,
+        "gender": "male",
+        "idType": "aadhar",
+        "idNumber": "1234-5678-9012"
+      }
+    ],
+    "seatClass": "economy",
+    "seats": ["A1"],
+    "totalAmount": 5500,
+    "payment": {
+      "razorpayOrderId": "order_test_123456",
+      "razorpayPaymentId": "pay_test_789012",
+      "status": "completed"
+    },
+    "status": "confirmed",
+    "createdAt": "2024-02-01T10:30:00.000Z",
+    "updatedAt": "2024-02-01T10:30:00.000Z"
+  },
+  {
+    "bookingId": "TRV001235EFGH",
+    "passengers": [
+      {
+        "name": "Jane Smith",
+        "age": 28,
+        "gender": "female",
+        "idType": "passport",
+        "idNumber": "P123456789"
+      },
+      {
+        "name": "Bob Smith",
+        "age": 32,
+        "gender": "male",
+        "idType": "license",
+        "idNumber": "DL123456789"
+      }
+    ],
+    "seatClass": "business",
+    "seats": ["B1", "B2"],
+    "totalAmount": 9000,
+    "payment": {
+      "razorpayOrderId": "order_test_123457",
+      "razorpayPaymentId": "pay_test_789013",
+      "status": "completed"
+    },
+    "status": "confirmed",
+    "createdAt": "2024-02-02T14:20:00.000Z",
+    "updatedAt": "2024-02-02T14:20:00.000Z"
+  },
+  {
+    "bookingId": "TRV001236IJKL",
+    "passengers": [
+      {
+        "name": "Mike Johnson",
+        "age": 35,
+        "gender": "male",
+        "idType": "aadhar",
+        "idNumber": "9876-5432-1098"
+      }
+    ],
+    "seatClass": "economy",
+    "seats": ["12A"],
+    "totalAmount": 1200,
+    "payment": {
+      "razorpayOrderId": "order_test_123458",
+      "razorpayPaymentId": "pay_test_789014",
+      "status": "completed"
+    },
+    "status": "confirmed",
+    "createdAt": "2024-02-03T09:15:00.000Z",
+    "updatedAt": "2024-02-03T09:15:00.000Z"
+  },
+  {
+    "bookingId": "TRV001237MNOP",
+    "passengers": [
+      {
+        "name": "Sarah Wilson",
+        "age": 26,
+        "gender": "female",
+        "idType": "voter",
+        "idNumber": "VOT123456789"
+      }
+    ],
+    "seatClass": "business",
+    "seats": ["15"],
+    "totalAmount": 1500,
+    "payment": {
+      "razorpayOrderId": "order_test_123459",
+      "razorpayPaymentId": "pay_test_789015",
+      "status": "completed"
+    },
+    "status": "confirmed",
+    "createdAt": "2024-02-04T16:45:00.000Z",
+    "updatedAt": "2024-02-04T16:45:00.000Z"
+  },
+  {
+    "bookingId": "TRV001238QRST",
+    "passengers": [
+      {
+        "name": "John Doe",
+        "age": 30,
+        "gender": "male",
+        "idType": "aadhar",
+        "idNumber": "1234-5678-9012"
+      }
+    ],
+    "seatClass": "economy",
+    "seats": ["22A"],
+    "totalAmount": 3200,
+    "payment": {
+      "status": "pending"
+    },
+    "status": "confirmed",
+    "createdAt": "2024-02-05T11:30:00.000Z",
+    "updatedAt": "2024-02-05T11:30:00.000Z"
+  }
+]

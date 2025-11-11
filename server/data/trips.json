@@ -1,0 +1,377 @@
+[
+  {
+    "type": "flight",
+    "operator": {
+      "name": "Air India",
+      "code": "AI-101",
+      "logo": ""
+    },
+    "origin": {
+      "city": "Mumbai",
+      "airport": "Chhatrapati Shivaji International",
+      "code": "BOM"
+    },
+    "destination": {
+      "city": "Delhi",
+      "airport": "Indira Gandhi International",
+      "code": "DEL"
+    },
+    "departure": {
+      "date": "2024-12-15T00:00:00.000Z",
+      "time": "06:00"
+    },
+    "arrival": {
+      "date": "2024-12-15T00:00:00.000Z",
+      "time": "08:30"
+    },
+    "duration": "2h 30m",
+    "price": {
+      "economy": 5500,
+      "business": 15000,
+      "first": 25000
+    },
+    "seats": {
+      "economy": {
+        "total": 150,
+        "available": 145
+      },
+      "business": {
+        "total": 20,
+        "available": 18
+      },
+      "first": {
+        "total": 8,
+        "available": 6
+      }
+    },
+    "amenities": ["WiFi", "Meals", "Entertainment", "Power Outlets"],
+    "status": "active",
+    "createdAt": "2024-01-01T00:00:00.000Z",
+    "updatedAt": "2024-01-01T00:00:00.000Z"
+  },
+  {
+    "type": "flight",
+    "operator": {
+      "name": "IndiGo",
+      "code": "6E-2134",
+      "logo": ""
+    },
+    "origin": {
+      "city": "Mumbai",
+      "airport": "Chhatrapati Shivaji International",
+      "code": "BOM"
+    },
+    "destination": {
+      "city": "Delhi",
+      "airport": "Indira Gandhi International",
+      "code": "DEL"
+    },
+    "departure": {
+      "date": "2024-12-15T00:00:00.000Z",
+      "time": "14:30"
+    },
+    "arrival": {
+      "date": "2024-12-15T00:00:00.000Z",
+      "time": "17:00"
+    },
+    "duration": "2h 30m",
+    "price": {
+      "economy": 4800,
+      "business": 12000
+    },
+    "seats": {
+      "economy": {
+        "total": 180,
+        "available": 165
+      },
+      "business": {
+        "total": 12,
+        "available": 10
+      }
+    },
+    "amenities": ["WiFi", "Snacks", "Entertainment"],
+    "status": "active",
+    "createdAt": "2024-01-01T00:00:00.000Z",
+    "updatedAt": "2024-01-01T00:00:00.000Z"
+  },
+  {
+    "type": "train",
+    "operator": {
+      "name": "Indian Railways",
+      "code": "12951",
+      "logo": ""
+    },
+    "origin": {
+      "city": "Mumbai",
+      "station": "Mumbai Central",
+      "code": "MMCT"
+    },
+    "destination": {
+      "city": "Delhi",
+      "station": "New Delhi",
+      "code": "NDLS"
+    },
+    "departure": {
+      "date": "2024-12-15T00:00:00.000Z",
+      "time": "16:25"
+    },
+    "arrival": {
+      "date": "2024-12-16T00:00:00.000Z",
+      "time": "08:35"
+    },
+    "duration": "16h 10m",
+    "price": {
+      "economy": 1200,
+      "business": 4500,
+      "first": 8000
+    },
+    "seats": {
+      "economy": {
+        "total": 200,
+        "available": 180
+      },
+      "business": {
+        "total": 50,
+        "available": 45
+      },
+      "first": {
+        "total": 20,
+        "available": 15
+      }
+    },
+    "amenities": ["AC", "Meals", "Bedding", "WiFi"],
+    "status": "active",
+    "createdAt": "2024-01-01T00:00:00.000Z",
+    "updatedAt": "2024-01-01T00:00:00.000Z"
+  },
+  {
+    "type": "bus",
+    "operator": {
+      "name": "RedBus Express",
+      "code": "RB-201",
+      "logo": ""
+    },
+    "origin": {
+      "city": "Bangalore",
+      "station": "Majestic Bus Stand",
+      "code": "BLR"
+    },
+    "destination": {
+      "city": "Chennai",
+      "station": "CMBT",
+      "code": "CHN"
+    },
+    "departure": {
+      "date": "2024-12-16T00:00:00.000Z",
+      "time": "22:00"
+    },
+    "arrival": {
+      "date": "2024-12-17T00:00:00.000Z",
+      "time": "06:30"
+    },
+    "duration": "8h 30m",
+    "price": {
+      "economy": 800,
+      "business": 1500
+    },
+    "seats": {
+      "economy": {
+        "total": 40,
+        "available": 35
+      },
+      "business": {
+        "total": 10,
+        "available": 8
+      }
+    },
+    "amenities": ["AC", "WiFi", "Charging Points", "Water Bottle"],
+    "status": "active",
+    "createdAt": "2024-01-01T00:00:00.000Z",
+    "updatedAt": "2024-01-01T00:00:00.000Z"
+  },
+  {
+    "type": "flight",
+    "operator": {
+      "name": "SpiceJet",
+      "code": "SG-8152",
+      "logo": ""
+    },
+    "origin": {
+      "city": "Bangalore",
+      "airport": "Kempegowda International",
+      "code": "BLR"
+    },
+    "destination": {
+      "city": "Chennai",
+      "airport": "Chennai International",
+      "code": "MAA"
+    },
+    "departure": {
+      "date": "2024-12-16T00:00:00.000Z",
+      "time": "07:45"
+    },
+    "arrival": {
+      "date": "2024-12-16T00:00:00.000Z",
+      "time": "08:50"
+    },
+    "duration": "1h 05m",
+    "price": {
+      "economy": 3200,
+      "business": 8500
+    },
+    "seats": {
+      "economy": {
+        "total": 186,
+        "available": 160
+      },
+      "business": {
+        "total": 8,
+        "available": 6
+      }
+    },
+    "amenities": ["WiFi", "Snacks", "Entertainment"],
+    "status": "active",
+    "createdAt": "2024-01-01T00:00:00.000Z",
+    "updatedAt": "2024-01-01T00:00:00.000Z"
+  },
+  {
+    "type": "train",
+    "operator": {
+      "name": "Indian Railways",
+      "code": "12607",
+      "logo": ""
+    },
+    "origin": {
+      "city": "Chennai",
+      "station": "Chennai Central",
+      "code": "MAS"
+    },
+    "destination": {
+      "city": "Bangalore",
+      "station": "Bangalore City",
+      "code": "SBC"
+    },
+    "departure": {
+      "date": "2024-12-17T00:00:00.000Z",
+      "time": "06:00"
+    },
+    "arrival": {
+      "date": "2024-12-17T00:00:00.000Z",
+      "time": "11:30"
+    },
+    "duration": "5h 30m",
+    "price": {
+      "economy": 850,
+      "business": 2800
+    },
+    "seats": {
+      "economy": {
+        "total": 150,
+        "available": 120
+      },
+      "business": {
+        "total": 30,
+        "available": 25
+      }
+    },
+    "amenities": ["AC", "Meals", "WiFi"],
+    "status": "active",
+    "createdAt": "2024-01-01T00:00:00.000Z",
+    "updatedAt": "2024-01-01T00:00:00.000Z"
+  },
+  {
+    "type": "flight",
+    "operator": {
+      "name": "Vistara",
+      "code": "UK-864",
+      "logo": ""
+    },
+    "origin": {
+      "city": "Delhi",
+      "airport": "Indira Gandhi International",
+      "code": "DEL"
+    },
+    "destination": {
+      "city": "Mumbai",
+      "airport": "Chhatrapati Shivaji International",
+      "code": "BOM"
+    },
+    "departure": {
+      "date": "2024-12-18T00:00:00.000Z",
+      "time": "19:30"
+    },
+    "arrival": {
+      "date": "2024-12-18T00:00:00.000Z",
+      "time": "22:00"
+    },
+    "duration": "2h 30m",
+    "price": {
+      "economy": 6200,
+      "business": 18000,
+      "first": 35000
+    },
+    "seats": {
+      "economy": {
+        "total": 158,
+        "available": 140
+      },
+      "business": {
+        "total": 20,
+        "available": 15
+      },
+      "first": {
+        "total": 8,
+        "available": 5
+      }
+    },
+    "amenities": ["WiFi", "Premium Meals", "Entertainment", "Lounge Access"],
+    "status": "active",
+    "createdAt": "2024-01-01T00:00:00.000Z",
+    "updatedAt": "2024-01-01T00:00:00.000Z"
+  },
+  {
+    "type": "bus",
+    "operator": {
+      "name": "Volvo Travels",
+      "code": "VT-305",
+      "logo": ""
+    },
+    "origin": {
+      "city": "Pune",
+      "station": "Pune Station",
+      "code": "PUNE"
+    },
+    "destination": {
+      "city": "Mumbai",
+      "station": "Dadar",
+      "code": "MUM"
+    },
+    "departure": {
+      "date": "2024-12-19T00:00:00.000Z",
+      "time": "23:30"
+    },
+    "arrival": {
+      "date": "2024-12-20T00:00:00.000Z",
+      "time": "03:00"
+    },
+    "duration": "3h 30m",
+    "price": {
+      "economy": 450,
+      "business": 800
+    },
+    "seats": {
+      "economy": {
+        "total": 45,
+        "available": 30
+      },
+      "business": {
+        "total": 15,
+        "available": 12
+      }
+    },
+    "amenities": ["AC", "WiFi", "Recliner Seats", "Blanket"],
+    "status": "active",
+    "createdAt": "2024-01-01T00:00:00.000Z",
+    "updatedAt": "2024-01-01T00:00:00.000Z"
+  }
+]
